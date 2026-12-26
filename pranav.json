@@ -1,7 +1,7 @@
 {
   "name": "Fancode Live Matches Data in Json",
   "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-  "last update time": "10:24:45 PM 26-12-2026",
+  "last update time": "02:07:31 AM 27-12-2026",
   "matches": [
     {
       "event_category": "Cricket",
@@ -76,18 +76,6 @@
       "startTime": "02:30:00 PM 27-12-2026"
     },
     {
-      "event_category": "Golf",
-      "match_id": 4251246,
-      "title": "BOS vs DET vs  SoFi Center, Florida (TGL Season 3)",
-      "match_name": "BOS vs DET",
-      "event_name": "TGL Season 3",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-Web.png",
-      "team_1": "BOS vs DET",
-      "team_2": " SoFi Center, Florida",
-      "status": "UPCOMING",
-      "startTime": "11:30:00 PM 27-12-2026"
-    },
-    {
       "event_category": "Cricket",
       "match_id": 4251281,
       "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
@@ -110,6 +98,18 @@
       "team_2": "Walton",
       "status": "UPCOMING",
       "startTime": "12:00:00 PM 28-12-2026"
+    },
+    {
+      "event_category": "Golf",
+      "match_id": 4251246,
+      "title": "BOS vs DET vs  SoFi Center, Florida (TGL Season 3)",
+      "match_name": "BOS vs DET",
+      "event_name": "TGL Season 3",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-Web.png",
+      "team_1": "BOS vs DET",
+      "team_2": " SoFi Center, Florida",
+      "status": "UPCOMING",
+      "startTime": "11:30:00 PM 27-12-2026"
     },
     {
       "event_category": "Golf",
@@ -410,6 +410,30 @@
       "team_2": "Al-Ahli Saudi FC",
       "status": "UPCOMING",
       "startTime": "07:30:00 PM 01-01-2027"
+    },
+    {
+      "event_category": "Football",
+      "match_id": 4250036,
+      "title": "Wrexham A.F.C. vs Bolton Wanderers (EFL Championship 2026-27)",
+      "match_name": "Wrexham A.F.C. vs Bolton Wanderers",
+      "event_name": "EFL Championship 2026-27",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250036_52993_WRX_BOL_fc-web.jpg",
+      "team_1": "Wrexham A.F.C.",
+      "team_2": "Bolton Wanderers",
+      "status": "UPCOMING",
+      "startTime": "08:30:00 PM 01-01-2027"
+    },
+    {
+      "event_category": "Football",
+      "match_id": 4250004,
+      "title": "Accrington Stanley vs Shrewsbury Town (League Two 2026-27)",
+      "match_name": "Accrington Stanley vs Shrewsbury Town",
+      "event_name": "League Two 2026-27",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png",
+      "team_1": "Accrington Stanley",
+      "team_2": "Shrewsbury Town",
+      "status": "UPCOMING",
+      "startTime": "08:30:00 PM 01-01-2027"
     }
   ],
   "Telegram": "https://t.me/addlist/6qALMSdKoVVkNWI1",
